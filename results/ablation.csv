@@ -1,0 +1,4 @@
+sensors,model,dimensions,params,cv_f1,cv_sd,accuracy,macro_precision,macro_recall,macro_f1
+both,ExtraTrees,64,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0.9114026538728798,0.01822541844344242,0.9127926705123854,0.9148698965097627,0.9083372151444329,0.9095760449991439
+acc_only,ExtraTrees,32,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 3}",0.8765181566234981,0.028281401019674107,0.8625721072276892,0.8645822746455458,0.8583152342604695,0.8598164586032367
+gyro_only,ExtraTrees,32,"{""extratreesclassifier__max_features"": 0.7, ""extratreesclassifier__min_samples_leaf"": 1}",0.7817987188195369,0.009198005187807527,0.7835086528673227,0.7873494816854261,0.7851837112513999,0.7833146405405893

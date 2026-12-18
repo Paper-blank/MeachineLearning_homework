@@ -1,0 +1,7 @@
+actual,Walk,Upstairs,Downstairs,Sitting,Standing,Lying
+Walk,467,11,18,0,0,0
+Upstairs,24,441,6,0,0,0
+Downstairs,24,61,335,0,0,0
+Sitting,0,0,0,408,83,0
+Standing,0,0,0,30,502,0
+Lying,0,0,0,0,0,537

@@ -1,0 +1,3 @@
+model,params,cv_f1,cv_sd,accuracy,macro_precision,macro_recall,macro_f1
+LogisticRegression,"{""logisticregression__C"": 1}",0.9099646176179984,0.021885471782564857,0.9185612487275195,0.9185106670894497,0.915082351890287,0.9158570059522261
+ExtraTrees,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0.9114026538728798,0.01822541844344242,0.9127926705123854,0.9148698965097627,0.9083372151444329,0.9095760449991439

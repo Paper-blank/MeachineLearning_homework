@@ -1,0 +1,16 @@
+model,sensors,params,selected,fold1_f1,fold2_f1,fold3_f1,cv_f1,cv_sd
+LogisticRegression,both,"{""logisticregression__C"": 0.1}",0,0.868989772595332,0.9320572154332725,0.9108437834075563,0.9039635904787203,0.026202778193450207
+LogisticRegression,both,"{""logisticregression__C"": 1}",1,0.8804118335756836,0.9327056520811863,0.9167763671971253,0.9099646176179984,0.021885471782564857
+LogisticRegression,both,"{""logisticregression__C"": 10}",0,0.8696854521366918,0.9261489843127283,0.9183192495943638,0.904717895347928,0.024977059400596066
+ExtraTrees,both,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",1,0.8859567021222577,0.9276790043114218,0.9205722551849599,0.9114026538728798,0.01822541844344242
+ExtraTrees,both,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 3}",0,0.8813747691476648,0.9234832254792167,0.9148580064281169,0.9065720003516661,0.01816175369984569
+ExtraTrees,both,"{""extratreesclassifier__max_features"": 0.7, ""extratreesclassifier__min_samples_leaf"": 1}",0,0.8388123578082126,0.9292002976579835,0.9146216641202992,0.8942114398621651,0.039622618610014024
+ExtraTrees,both,"{""extratreesclassifier__max_features"": 0.7, ""extratreesclassifier__min_samples_leaf"": 3}",0,0.8567351232154102,0.9334054828267329,0.9068464294597124,0.8989956785006186,0.03178900993214131
+ExtraTrees,acc_only,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0,0.8234838929351427,0.9107069797476367,0.8870123000878234,0.8737343909235342,0.036825660185132704
+ExtraTrees,acc_only,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 3}",1,0.8408855741546746,0.9100664459956324,0.8786024497201871,0.8765181566234981,0.028281401019674107
+ExtraTrees,acc_only,"{""extratreesclassifier__max_features"": 0.7, ""extratreesclassifier__min_samples_leaf"": 1}",0,0.8132659214258343,0.9001622575272483,0.884976191624785,0.8661347901926225,0.03789452126546701
+ExtraTrees,acc_only,"{""extratreesclassifier__max_features"": 0.7, ""extratreesclassifier__min_samples_leaf"": 3}",0,0.8129530418430436,0.9014010862017355,0.8790993010497665,0.8644844763648486,0.03755847852036828
+ExtraTrees,gyro_only,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 1}",0,0.7491540045655749,0.7616613805694993,0.7837323648245444,0.7648492499865395,0.014295398633006507
+ExtraTrees,gyro_only,"{""extratreesclassifier__max_features"": ""sqrt"", ""extratreesclassifier__min_samples_leaf"": 3}",0,0.7346751105192323,0.7588774560765549,0.7741653913893941,0.7559059859950604,0.01625818351138855
+ExtraTrees,gyro_only,"{""extratreesclassifier__max_features"": 0.7, ""extratreesclassifier__min_samples_leaf"": 1}",1,0.769057914273887,0.7904404365261054,0.7858978056586183,0.7817987188195369,0.009198005187807527
+ExtraTrees,gyro_only,"{""extratreesclassifier__max_features"": 0.7, ""extratreesclassifier__min_samples_leaf"": 3}",0,0.7621764944619237,0.7808600375548286,0.7782515866289917,0.773762706215248,0.008261607234784987
